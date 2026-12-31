@@ -1,0 +1,1 @@
+{"name": "Lesson Library", "short_name": "Lessons", "start_url": "./", "display": "standalone", "background_color": "#f2f3f8", "theme_color": "#f2f3f8", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
